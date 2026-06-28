@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{9d349ca3-09c5-4d2f-a5f5-403895d0876b}</ProjectGuid>
+    <RootNamespace>Week10</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <IncludePath>$(ProjectDir);$(ProjectDir)01_Manager;$(ProjectDir)02_Scene;$(ProjectDir)03_Object;$(ProjectDir)03_Object\Creature;$(ProjectDir)03_Object\Creature\Monster;$(ProjectDir)03_Object\Effect;$(ProjectDir)03_Object\Item;$(ProjectDir)03_Object\Skill;$(ProjectDir)03_Object\Skill\Projectile;$(ProjectDir)03_Object\Skill\Spear;$(ProjectDir)04_Resource;$(ProjectDir)05_Component;$(ProjectDir)06_UI;$(ProjectDir)99_Common;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(SolutionDir)Binaries\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)Intermediate\$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="03_Object\Actor.h" />
+    <ClInclude Include="03_Object\Skill\Projectile\Arrow.h" />
+    <ClInclude Include="03_Object\Skill\BlackHole.h" />
+    <ClInclude Include="03_Object\Creature\Monster\BossOctopus.h" />
+    <ClInclude Include="03_Object\Creature\Monster\BossSnake.h" />
+    <ClInclude Include="05_Component\BoxCollider.h" />
+    <ClInclude Include="06_UI\Button.h" />
+    <ClInclude Include="05_Component\CameraComponent.h" />
+    <ClInclude Include="03_Object\Skill\ChainLightning.h" />
+    <ClInclude Include="05_Component\Collider.h" />
+    <ClInclude Include="01_Manager\CollisionManager.h" />
+    <ClInclude Include="05_Component\Component.h" />
+    <ClInclude Include="03_Object\Creature\Creature.h" />
+    <ClInclude Include="06_UI\DamageText.h" />
+    <ClInclude Include="03_Object\Effect\DangerZoneActor.h" />
+    <ClInclude Include="99_Common\Defines.h" />
+    <ClInclude Include="02_Scene\DevScene.h" />
+    <ClInclude Include="02_Scene\EditScene.h" />
+    <ClInclude Include="02_Scene\EndingScene.h" />
+    <ClInclude Include="99_Common\Enums.h" />
+    <ClInclude Include="03_Object\Skill\Projectile\FireBall.h" />
+    <ClInclude Include="03_Object\Skill\Projectile\FireBallFireOrc.h" />
+    <ClInclude Include="03_Object\Skill\Projectile\FireBallRedSnake.h" />
+    <ClInclude Include="03_Object\Creature\Monster\FireOrc.h" />
+    <ClInclude Include="04_Resource\Flipbook.h" />
+    <ClInclude Include="03_Object\FlipbookActor.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="03_Object\GameObject.h" />
+    <ClInclude Include="02_Scene\MainMenuScene.h" />
+    <ClInclude Include="03_Object\Item\StatPotion.h" />
+    <ClInclude Include="03_Object\Effect\HitEffect.h" />
+    <ClInclude Include="03_Object\Skill\Spear\HolySpear.h" />
+    <ClInclude Include="03_Object\Skill\Spear\HolySpearAftershock.h" />
+    <ClInclude Include="03_Object\Skill\Spear\HolySpearCutscene.h" />
+    <ClInclude Include="06_UI\InfoUI.h" />
+    <ClInclude Include="01_Manager\InputManager.h" />
+    <ClInclude Include="06_UI\MessageUI.h" />
+    <ClInclude Include="03_Object\Creature\Monster\Monster.h" />
+    <ClInclude Include="03_Object\Creature\Monster\Orc.h" />
+    <ClInclude Include="06_UI\Panel.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="03_Object\Creature\Player.h" />
+    <ClInclude Include="03_Object\Skill\PlayerSkillData.h" />
+    <ClInclude Include="03_Object\Skill\Projectile\Projectile.h" />
+    <ClInclude Include="03_Object\Creature\Monster\RedSnake.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="04_Resource\ResourceBase.h" />
+    <ClInclude Include="01_Manager\ResourceManager.h" />
+    <ClInclude Include="02_Scene\Scene.h" />
+    <ClInclude Include="01_Manager\SceneManager.h" />
+    <ClInclude Include="03_Object\Creature\Monster\Snake.h" />
+    <ClInclude Include="04_Resource\Sound.h" />
+    <ClInclude Include="01_Manager\SoundManager.h" />
+    <ClInclude Include="05_Component\SphereCollider.h" />
+    <ClInclude Include="04_Resource\Sprite.h" />
+    <ClInclude Include="03_Object\SpriteActor.h" />
+    <ClInclude Include="06_UI\StatusUI.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="03_Object\Effect\TeleportEffect.h" />
+    <ClInclude Include="06_UI\TestPanel.h" />
+    <ClInclude Include="04_Resource\Texture.h" />
+    <ClInclude Include="04_Resource\Tilemap.h" />
+    <ClInclude Include="03_Object\TilemapActor.h" />
+    <ClInclude Include="01_Manager\TimeManager.h" />
+    <ClInclude Include="99_Common\Types.h" />
+    <ClInclude Include="06_UI\UI.h" />
+    <ClInclude Include="99_Common\Utils.h" />
+    <ClInclude Include="99_Common\Values.h" />
+    <ClInclude Include="03_Object\Skill\Wave.h" />
+    <ClInclude Include="Week10.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="03_Object\Actor.cpp" />
+    <ClCompile Include="03_Object\Skill\Projectile\Arrow.cpp" />
+    <ClCompile Include="03_Object\Skill\BlackHole.cpp" />
+    <ClCompile Include="03_Object\Creature\Monster\BossOctopus.cpp" />
+    <ClCompile Include="03_Object\Creature\Monster\BossSnake.cpp" />
+    <ClCompile Include="05_Component\BoxCollider.cpp" />
+    <ClCompile Include="06_UI\Button.cpp" />
+    <ClCompile Include="05_Component\CameraComponent.cpp" />
+    <ClCompile Include="03_Object\Skill\ChainLightning.cpp" />
+    <ClCompile Include="05_Component\Collider.cpp" />
+    <ClCompile Include="01_Manager\CollisionManager.cpp" />
+    <ClCompile Include="05_Component\Component.cpp" />
+    <ClCompile Include="03_Object\Creature\Creature.cpp" />
+    <ClCompile Include="06_UI\DamageText.cpp" />
+    <ClCompile Include="03_Object\Effect\DangerZoneActor.cpp" />
+    <ClCompile Include="02_Scene\DevScene.cpp" />
+    <ClCompile Include="02_Scene\EditScene.cpp" />
+    <ClCompile Include="02_Scene\EndingScene.cpp" />
+    <ClCompile Include="03_Object\Skill\Projectile\FireBall.cpp" />
+    <ClCompile Include="03_Object\Skill\Projectile\FireBallFireOrc.cpp" />
+    <ClCompile Include="03_Object\Skill\Projectile\FireBallRedSnake.cpp" />
+    <ClCompile Include="03_Object\Creature\Monster\FireOrc.cpp" />
+    <ClCompile Include="04_Resource\Flipbook.cpp" />
+    <ClCompile Include="03_Object\FlipbookActor.cpp" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="03_Object\GameObject.cpp" />
+    <ClCompile Include="02_Scene\MainMenuScene.cpp" />
+    <ClCompile Include="03_Object\Item\StatPotion.cpp" />
+    <ClCompile Include="03_Object\Effect\HitEffect.cpp" />
+    <ClCompile Include="03_Object\Skill\Spear\HolySpear.cpp" />
+    <ClCompile Include="03_Object\Skill\Spear\HolySpearAftershock.cpp" />
+    <ClCompile Include="03_Object\Skill\Spear\HolySpearCutscene.cpp" />
+    <ClCompile Include="06_UI\InfoUI.cpp" />
+    <ClCompile Include="01_Manager\InputManager.cpp" />
+    <ClCompile Include="06_UI\MessageUI.cpp" />
+    <ClCompile Include="03_Object\Creature\Monster\Monster.cpp" />
+    <ClCompile Include="03_Object\Creature\Monster\Orc.cpp" />
+    <ClCompile Include="06_UI\Panel.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="03_Object\Creature\Player.cpp" />
+    <ClCompile Include="03_Object\Skill\PlayerSkillData.cpp" />
+    <ClCompile Include="03_Object\Skill\Projectile\Projectile.cpp" />
+    <ClCompile Include="03_Object\Creature\Monster\RedSnake.cpp" />
+    <ClCompile Include="04_Resource\ResourceBase.cpp" />
+    <ClCompile Include="01_Manager\ResourceManager.cpp" />
+    <ClCompile Include="02_Scene\Scene.cpp" />
+    <ClCompile Include="01_Manager\SceneManager.cpp" />
+    <ClCompile Include="03_Object\Creature\Monster\Snake.cpp" />
+    <ClCompile Include="04_Resource\Sound.cpp" />
+    <ClCompile Include="01_Manager\SoundManager.cpp" />
+    <ClCompile Include="05_Component\SphereCollider.cpp" />
+    <ClCompile Include="04_Resource\Sprite.cpp" />
+    <ClCompile Include="03_Object\SpriteActor.cpp" />
+    <ClCompile Include="06_UI\StatusUI.cpp" />
+    <ClCompile Include="03_Object\Effect\TeleportEffect.cpp" />
+    <ClCompile Include="06_UI\TestPanel.cpp" />
+    <ClCompile Include="04_Resource\Texture.cpp" />
+    <ClCompile Include="04_Resource\Tilemap.cpp" />
+    <ClCompile Include="03_Object\TilemapActor.cpp" />
+    <ClCompile Include="01_Manager\TimeManager.cpp" />
+    <ClCompile Include="06_UI\UI.cpp" />
+    <ClCompile Include="99_Common\Utils.cpp" />
+    <ClCompile Include="03_Object\Skill\Wave.cpp" />
+    <ClCompile Include="Week10.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Week10.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico" />
+    <Image Include="Week10.ico" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,513 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="소스 파일\00. MainGame">
+      <UniqueIdentifier>{f3e593fa-d700-4fcd-afef-06d6a355e23d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\99. Headers">
+      <UniqueIdentifier>{a65df85f-2285-4681-88f4-8ba8cc40c2b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\01. Manager">
+      <UniqueIdentifier>{e46bd2d5-ce27-4190-84af-ed70f2fdd8a5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\99. Headers\Default">
+      <UniqueIdentifier>{da873686-cccc-4564-b066-b443aa650639}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\02. Scene">
+      <UniqueIdentifier>{2702be34-9656-4281-aeca-0bfc503732bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\03. Objects">
+      <UniqueIdentifier>{3447d7cb-5677-4148-82ac-3d9643c1c73d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\02. Scene\Game">
+      <UniqueIdentifier>{ef823856-65de-4100-b844-b1a08b6bfae0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\03. Objects\Game">
+      <UniqueIdentifier>{40257719-e51d-4348-b21e-72cea212dd24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\04. Resources">
+      <UniqueIdentifier>{7442c3b5-5c0e-4248-b8bd-929a101012df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\04. Resources\Game">
+      <UniqueIdentifier>{c26a67b2-4b3f-4179-8569-9551a36473f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\01. Manager\Game">
+      <UniqueIdentifier>{ed1759bb-6b85-479d-a8de-a02831ebb5ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\05. Component">
+      <UniqueIdentifier>{c811979f-942d-4aeb-8701-245675e4b4ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\03. Objects\Unreal">
+      <UniqueIdentifier>{cb09f4ca-a55f-42eb-a72c-140186771a23}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\05. Component\Camera">
+      <UniqueIdentifier>{026a27fb-b5a6-4358-aaf2-4c5b2c5ea3eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\05. Component\Collision">
+      <UniqueIdentifier>{9ef8a80b-7e6f-4862-bb74-1bf1e1137e89}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\05. Component\Game">
+      <UniqueIdentifier>{5c0a4897-feb1-4d26-b5fb-18441a358a98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\06. UI">
+      <UniqueIdentifier>{fe8c78bb-8092-4bc2-bd08-90b3e9f6184f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\06. UI\Game">
+      <UniqueIdentifier>{4ee856f5-8bb3-4f03-b6eb-b633d4846729}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\04. Resources\Paper2D">
+      <UniqueIdentifier>{46c131a5-0325-45b2-9b2a-a9a06f680508}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\03. Objects\Game\Creature">
+      <UniqueIdentifier>{5bc80688-f55c-405b-9993-1846b1da18b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\03. Objects\Game\Effect">
+      <UniqueIdentifier>{3e8bbdff-8815-489c-90d4-b1106a63b161}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\03. Objects\Game\Item">
+      <UniqueIdentifier>{a4c0352a-f149-433d-b0dc-3c5923daead7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\03. Objects\Game\Skill">
+      <UniqueIdentifier>{2e9fef59-0f8b-435c-8d39-62e5d675f5c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\03. Objects\Game\Skill\Projectile">
+      <UniqueIdentifier>{3a11bcc3-36c5-4c30-846c-fb6b4b8d467c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\03. Objects\Game\Skill\Spear">
+      <UniqueIdentifier>{8ba284d7-3a2d-4320-847f-1f3cf5f010bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="소스 파일\03. Objects\Game\Creature\Monsters">
+      <UniqueIdentifier>{a1e85661-6870-4915-8dc5-fd070bc2703a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Week10.h">
+      <Filter>소스 파일\00. MainGame</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>소스 파일\99. Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="99_Common\Defines.h">
+      <Filter>소스 파일\99. Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="99_Common\Enums.h">
+      <Filter>소스 파일\99. Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="99_Common\Types.h">
+      <Filter>소스 파일\99. Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>소스 파일\99. Headers\Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>소스 파일\99. Headers\Default</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>소스 파일\99. Headers\Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>소스 파일\00. MainGame</Filter>
+    </ClInclude>
+    <ClInclude Include="01_Manager\InputManager.h">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="01_Manager\TimeManager.h">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="99_Common\Utils.h">
+      <Filter>소스 파일\99. Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="02_Scene\Scene.h">
+      <Filter>소스 파일\02. Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="02_Scene\DevScene.h">
+      <Filter>소스 파일\02. Scene\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="01_Manager\SceneManager.h">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="02_Scene\EditScene.h">
+      <Filter>소스 파일\02. Scene\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="04_Resource\ResourceBase.h">
+      <Filter>소스 파일\04. Resources</Filter>
+    </ClInclude>
+    <ClInclude Include="01_Manager\ResourceManager.h">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="99_Common\Values.h">
+      <Filter>소스 파일\99. Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="05_Component\Component.h">
+      <Filter>소스 파일\05. Component</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Actor.h">
+      <Filter>소스 파일\03. Objects\Unreal</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\SpriteActor.h">
+      <Filter>소스 파일\03. Objects\Unreal</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\FlipbookActor.h">
+      <Filter>소스 파일\03. Objects\Unreal</Filter>
+    </ClInclude>
+    <ClInclude Include="05_Component\CameraComponent.h">
+      <Filter>소스 파일\05. Component\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="05_Component\Collider.h">
+      <Filter>소스 파일\05. Component\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="05_Component\BoxCollider.h">
+      <Filter>소스 파일\05. Component\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="05_Component\SphereCollider.h">
+      <Filter>소스 파일\05. Component\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="01_Manager\CollisionManager.h">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="06_UI\UI.h">
+      <Filter>소스 파일\06. UI</Filter>
+    </ClInclude>
+    <ClInclude Include="06_UI\Button.h">
+      <Filter>소스 파일\06. UI</Filter>
+    </ClInclude>
+    <ClInclude Include="06_UI\Panel.h">
+      <Filter>소스 파일\06. UI</Filter>
+    </ClInclude>
+    <ClInclude Include="06_UI\TestPanel.h">
+      <Filter>소스 파일\06. UI\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="04_Resource\Flipbook.h">
+      <Filter>소스 파일\04. Resources\Paper2D</Filter>
+    </ClInclude>
+    <ClInclude Include="04_Resource\Sprite.h">
+      <Filter>소스 파일\04. Resources\Paper2D</Filter>
+    </ClInclude>
+    <ClInclude Include="04_Resource\Texture.h">
+      <Filter>소스 파일\04. Resources\Paper2D</Filter>
+    </ClInclude>
+    <ClInclude Include="04_Resource\Tilemap.h">
+      <Filter>소스 파일\04. Resources\Paper2D</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\TilemapActor.h">
+      <Filter>소스 파일\03. Objects\Unreal</Filter>
+    </ClInclude>
+    <ClInclude Include="04_Resource\Sound.h">
+      <Filter>소스 파일\04. Resources</Filter>
+    </ClInclude>
+    <ClInclude Include="01_Manager\SoundManager.h">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\GameObject.h">
+      <Filter>소스 파일\03. Objects\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Creature\Player.h">
+      <Filter>소스 파일\03. Objects\Game\Creature</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\Projectile\Arrow.h">
+      <Filter>소스 파일\03. Objects\Game\Skill\Projectile</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\Projectile\Projectile.h">
+      <Filter>소스 파일\03. Objects\Game\Skill\Projectile</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Effect\HitEffect.h">
+      <Filter>소스 파일\03. Objects\Game\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Creature\Creature.h">
+      <Filter>소스 파일\03. Objects\Game\Creature</Filter>
+    </ClInclude>
+    <ClInclude Include="06_UI\StatusUI.h">
+      <Filter>소스 파일\06. UI\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Item\StatPotion.h">
+      <Filter>소스 파일\03. Objects\Game\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\Projectile\FireBall.h">
+      <Filter>소스 파일\03. Objects\Game\Skill\Projectile</Filter>
+    </ClInclude>
+    <ClInclude Include="06_UI\MessageUI.h">
+      <Filter>소스 파일\06. UI\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\BlackHole.h">
+      <Filter>소스 파일\03. Objects\Game\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\ChainLightning.h">
+      <Filter>소스 파일\03. Objects\Game\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\Wave.h">
+      <Filter>소스 파일\03. Objects\Game\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\Spear\HolySpearCutscene.h">
+      <Filter>소스 파일\03. Objects\Game\Skill\Spear</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\Spear\HolySpear.h">
+      <Filter>소스 파일\03. Objects\Game\Skill\Spear</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\Spear\HolySpearAftershock.h">
+      <Filter>소스 파일\03. Objects\Game\Skill\Spear</Filter>
+    </ClInclude>
+    <ClInclude Include="06_UI\InfoUI.h">
+      <Filter>소스 파일\06. UI\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\PlayerSkillData.h">
+      <Filter>소스 파일\03. Objects\Game\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Creature\Monster\Monster.h">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Creature\Monster\Orc.h">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Creature\Monster\Snake.h">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Creature\Monster\RedSnake.h">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\Projectile\FireBallRedSnake.h">
+      <Filter>소스 파일\03. Objects\Game\Skill\Projectile</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Creature\Monster\FireOrc.h">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Skill\Projectile\FireBallFireOrc.h">
+      <Filter>소스 파일\03. Objects\Game\Skill\Projectile</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Creature\Monster\BossSnake.h">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Effect\DangerZoneActor.h">
+      <Filter>소스 파일\03. Objects\Game\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Creature\Monster\BossOctopus.h">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClInclude>
+    <ClInclude Include="06_UI\DamageText.h">
+      <Filter>소스 파일\06. UI\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="02_Scene\MainMenuScene.h">
+      <Filter>소스 파일\02. Scene\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="03_Object\Effect\TeleportEffect.h">
+      <Filter>소스 파일\03. Objects\Game\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="02_Scene\EndingScene.h">
+      <Filter>소스 파일\02. Scene\Game</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Week10.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="Week10.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Week10.cpp">
+      <Filter>소스 파일\00. MainGame</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>소스 파일\00. MainGame</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Manager\InputManager.cpp">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Manager\TimeManager.cpp">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="99_Common\Utils.cpp">
+      <Filter>소스 파일\99. Headers</Filter>
+    </ClCompile>
+    <ClCompile Include="02_Scene\Scene.cpp">
+      <Filter>소스 파일\02. Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="02_Scene\DevScene.cpp">
+      <Filter>소스 파일\02. Scene\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Manager\SceneManager.cpp">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="02_Scene\EditScene.cpp">
+      <Filter>소스 파일\02. Scene\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="04_Resource\ResourceBase.cpp">
+      <Filter>소스 파일\04. Resources</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Manager\ResourceManager.cpp">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="05_Component\Component.cpp">
+      <Filter>소스 파일\05. Component</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Actor.cpp">
+      <Filter>소스 파일\03. Objects\Unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\SpriteActor.cpp">
+      <Filter>소스 파일\03. Objects\Unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\FlipbookActor.cpp">
+      <Filter>소스 파일\03. Objects\Unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="05_Component\CameraComponent.cpp">
+      <Filter>소스 파일\05. Component\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="05_Component\Collider.cpp">
+      <Filter>소스 파일\05. Component\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="05_Component\BoxCollider.cpp">
+      <Filter>소스 파일\05. Component\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="05_Component\SphereCollider.cpp">
+      <Filter>소스 파일\05. Component\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Manager\CollisionManager.cpp">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="06_UI\UI.cpp">
+      <Filter>소스 파일\06. UI</Filter>
+    </ClCompile>
+    <ClCompile Include="06_UI\Button.cpp">
+      <Filter>소스 파일\06. UI</Filter>
+    </ClCompile>
+    <ClCompile Include="06_UI\Panel.cpp">
+      <Filter>소스 파일\06. UI</Filter>
+    </ClCompile>
+    <ClCompile Include="06_UI\TestPanel.cpp">
+      <Filter>소스 파일\06. UI\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="04_Resource\Flipbook.cpp">
+      <Filter>소스 파일\04. Resources\Paper2D</Filter>
+    </ClCompile>
+    <ClCompile Include="04_Resource\Sprite.cpp">
+      <Filter>소스 파일\04. Resources\Paper2D</Filter>
+    </ClCompile>
+    <ClCompile Include="04_Resource\Texture.cpp">
+      <Filter>소스 파일\04. Resources\Paper2D</Filter>
+    </ClCompile>
+    <ClCompile Include="04_Resource\Tilemap.cpp">
+      <Filter>소스 파일\04. Resources\Paper2D</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\TilemapActor.cpp">
+      <Filter>소스 파일\03. Objects\Unreal</Filter>
+    </ClCompile>
+    <ClCompile Include="04_Resource\Sound.cpp">
+      <Filter>소스 파일\04. Resources</Filter>
+    </ClCompile>
+    <ClCompile Include="01_Manager\SoundManager.cpp">
+      <Filter>소스 파일\01. Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\GameObject.cpp">
+      <Filter>소스 파일\03. Objects\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Creature\Player.cpp">
+      <Filter>소스 파일\03. Objects\Game\Creature</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\Projectile\Arrow.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill\Projectile</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\Projectile\Projectile.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill\Projectile</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Effect\HitEffect.cpp">
+      <Filter>소스 파일\03. Objects\Game\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Creature\Creature.cpp">
+      <Filter>소스 파일\03. Objects\Game\Creature</Filter>
+    </ClCompile>
+    <ClCompile Include="06_UI\StatusUI.cpp">
+      <Filter>소스 파일\06. UI\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Item\StatPotion.cpp">
+      <Filter>소스 파일\03. Objects\Game\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\Projectile\FireBall.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill\Projectile</Filter>
+    </ClCompile>
+    <ClCompile Include="06_UI\MessageUI.cpp">
+      <Filter>소스 파일\06. UI\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\BlackHole.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\ChainLightning.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\Wave.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\Spear\HolySpearCutscene.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill\Spear</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\Spear\HolySpear.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill\Spear</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\Spear\HolySpearAftershock.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill\Spear</Filter>
+    </ClCompile>
+    <ClCompile Include="06_UI\InfoUI.cpp">
+      <Filter>소스 파일\06. UI\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\PlayerSkillData.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Creature\Monster\Monster.cpp">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Creature\Monster\Orc.cpp">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Creature\Monster\Snake.cpp">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Creature\Monster\RedSnake.cpp">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\Projectile\FireBallRedSnake.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill\Projectile</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Creature\Monster\FireOrc.cpp">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Skill\Projectile\FireBallFireOrc.cpp">
+      <Filter>소스 파일\03. Objects\Game\Skill\Projectile</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Creature\Monster\BossSnake.cpp">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Effect\DangerZoneActor.cpp">
+      <Filter>소스 파일\03. Objects\Game\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Creature\Monster\BossOctopus.cpp">
+      <Filter>소스 파일\03. Objects\Game\Creature\Monsters</Filter>
+    </ClCompile>
+    <ClCompile Include="06_UI\DamageText.cpp">
+      <Filter>소스 파일\06. UI\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="02_Scene\MainMenuScene.cpp">
+      <Filter>소스 파일\02. Scene\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="03_Object\Effect\TeleportEffect.cpp">
+      <Filter>소스 파일\03. Objects\Game\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="02_Scene\EndingScene.cpp">
+      <Filter>소스 파일\02. Scene\Game</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

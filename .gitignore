@@ -1,0 +1,32 @@
+# ---- Build output ----
+[Bb]inaries/
+[Ii]ntermediate/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+
+# ---- Visual Studio ----
+.vs/
+*.user
+*.aps
+*.VC.db
+*.VC.opendb
+*.suo
+
+# ---- JetBrains (Rider/ReSharper) ----
+.idea/
+
+# ---- Doxygen / UML 산출물 ----
+Docs/
+mega_uml_*.png
+mega_uml_*.puml
